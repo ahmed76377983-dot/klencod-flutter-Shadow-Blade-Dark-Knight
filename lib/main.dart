@@ -1318,7 +1318,6 @@ class _GameScreenState extends State<GameScreen> with SingleTickerProviderStateM
                 color: Colors.white.withOpacity(0.07),
                 border: Border.all(color: Colors.white30, width: 2),
               ),
-              name: shadow_blade
                           ),
           ),
           Positioned(
