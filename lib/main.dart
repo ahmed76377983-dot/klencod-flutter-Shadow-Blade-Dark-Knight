@@ -1625,7 +1625,7 @@ class GamePainter extends CustomPainter {
       canvas.translate(rect.left, rect.top);
       final sz = Size(rect.width, rect.height);
       if (e.isWolf) {
-        WolfPainter(facingLeft:
+    
                 WolfPainter(facingLeft: e.facingLeft, walkPhase: e.walkPhase, hitFlash: e.hitFlash)
             .paint(canvas, sz);
       } else {
