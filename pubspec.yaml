@@ -1,7 +1,7 @@
-name: shadow_blade_dark_knight
-description: A professional task manager built with Flutter.
+name: shadow_blade
+description: "Shadow Blade: Dark Knight"
 publish_to: 'none'
-version: 1.0.0+1
+version: 1.0.0+2
 
 environment:
   sdk: '>=3.0.0 <4.0.0'
@@ -9,7 +9,29 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  shared_preferences: ^2.2.2
+  shared_preferences: ^2.3.2
+  audioplayers: ^5.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
 
 flutter:
   uses-material-design: true
+  assets:
+    - assets/bg1.jpg
+    - assets/knight_idle.png
+    - assets/knight_walk.png
+    - assets/knight_attack.png
+    - assets/knight_hurt.png
+    - assets/wolf.png
+    - assets/skeleton.png
+    - assets/sfx/sword_swing.ogg
+    - assets/sfx/hit.ogg
+    - assets/sfx/strong_hit.ogg
+    - assets/sfx/enemy_kill.ogg
+    - assets/sfx/wolf_growl.ogg
+    - assets/sfx/skeleton_rattle.ogg
+    - assets/sfx/coin_pickup.ogg
+    - assets/sfx/rage_powerup.ogg
